@@ -1,2 +1,15 @@
-# gscg-case-competition-guide
-Guide for GSCG associates on running the case competition
+# GSCG Case Competition Guide
+
+The associate's playbook for running the Gonzaga Sport Consulting Group Case Competition: timeline, logistics, judging, feedback, final round and email templates.
+
+## Structure
+
+- `index.html`: the full guide (one scrolling page with sidebar navigation)
+- `css/styles.css`: styles (GSCG navy / red / gold)
+- `js/main.js`: sidebar highlighting, mobile menu, copy buttons on templates
+
+## Updating
+
+Edit `index.html` and push to `main`. GitHub Pages publishes the site automatically (Settings → Pages → Deploy from branch → `main` / root).
+
+Add a new entry to **Lessons learned** every semester.
