@@ -63,18 +63,9 @@ a { color: var(--red); text-decoration-thickness: 1px; text-underline-offset: 3p
 }
 
 .logo {
-  width: 46px;
-  height: 46px;
-  background: var(--red);
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  grid-template-rows: 1fr 1fr;
-  place-items: center;
-  font-family: var(--display);
-  font-size: 19px;
-  line-height: 1;
-  color: #fff;
-  padding: 5px;
+  width: 40px;
+  height: auto;
+  display: block;
   flex-shrink: 0;
 }
 
