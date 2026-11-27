@@ -6,9 +6,13 @@
     .map((link) => document.querySelector(link.getAttribute("href")))
     .filter(Boolean);
 
+  const current = document.getElementById("current-section");
+
   function setActive(id) {
     links.forEach((link) => {
-      link.classList.toggle("active", link.getAttribute("href") === "#" + id);
+      const on = link.getAttribute("href") === "#" + id;
+      link.classList.toggle("active", on);
+      if (on && current) current.textContent = link.textContent;
     });
   }
 
