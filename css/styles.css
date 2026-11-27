@@ -459,7 +459,7 @@ tr.highlight td { background: rgba(208, 17, 43, 0.05); }
 
 .ros { display: grid; gap: 0; border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line); background: var(--paper); }
 
-.ros-row { display: grid; grid-template-columns: 130px 1fr; border-top: 1px solid var(--line); }
+.ros-row { display: grid; grid-template-columns: 160px 1fr; border-top: 1px solid var(--line); }
 .ros-row:first-child { border-top: none; }
 
 .ros-time {
