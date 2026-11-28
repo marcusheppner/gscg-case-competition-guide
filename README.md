@@ -12,4 +12,4 @@ The associate's playbook for running the Gonzaga Sport Consulting Group Case Com
 
 Edit `index.html` and push to `main`. GitHub Pages publishes the site automatically (Settings → Pages → Deploy from branch → `main` / root).
 
-Add a new entry to **Lessons learned** every semester.
+Update the guide each semester with anything that changed.
