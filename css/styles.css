@@ -471,6 +471,22 @@ tr.highlight td { background: rgba(208, 17, 43, 0.05); }
 }
 
 .ros-what { padding: 16px 22px; }
+.ros-time small { display: block; font-weight: 600; font-size: 13px; color: var(--gold); margin-top: 2px; }
+
+.slot-wrap { margin-top: 24px; background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px 26px; }
+.slot-bar { display: grid; grid-template-columns: 2fr 1fr; border-radius: 8px; overflow: hidden; }
+.slot-bar .seg { padding: 14px 16px; display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+.slot-bar .seg b { font-weight: 800; }
+.slot-bar .seg span { font-size: 14px; font-weight: 700; }
+.slot-bar .present { background: var(--navy-800); color: #fff; }
+.slot-bar .present span { color: var(--gold); }
+.slot-bar .fb { background: var(--gold); color: var(--ink); }
+.slot-ticks { position: relative; height: 26px; font-size: 13px; font-weight: 700; color: var(--muted); }
+.slot-ticks span { position: absolute; top: 6px; }
+.slot-ticks .t0 { left: 0; }
+.slot-ticks .t10 { left: 66.667%; transform: translateX(-50%); }
+.slot-ticks .t15 { right: 0; }
+.slot-wrap .note { margin: 6px 0 0; }
 .ros-what strong { color: var(--ink); }
 
 /* ---------- Templates ---------- */
