@@ -5,7 +5,8 @@ The associate's playbook for running the Gonzaga Sport Consulting Group Case Com
 ## Structure
 
 - `index.html`: the full guide (one scrolling page with sidebar navigation)
-- `css/styles.css`: styles (GSCG navy / red / gold)
+- `css/styles.css`: styles, following the GSCG Brand Kit (navy, red, cream; Barlow / Barlow Condensed)
+- `img/`: official GSCG logos from the brand kit
 - `js/main.js`: sidebar highlighting, mobile menu, copy buttons on templates
 
 ## Updating

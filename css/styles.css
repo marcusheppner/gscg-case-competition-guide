@@ -1,26 +1,28 @@
 /* GSCG Case Competition Guide
-   Palette and type drawn from GSCG materials: navy base, red accent, gold secondary. */
+   Colors and type follow the GSCG Brand Kit (Nov 2026):
+   navy + cream backgrounds, red accent used sparingly, GU Blue 30% secondary,
+   Barlow Condensed ExtraBold (caps) headlines, Barlow body. */
 
 :root {
-  --navy-950: #060d1f;
-  --navy-900: #0a1630;
-  --navy-800: #0b1f45;
-  --navy-700: #13285a;
-  --red: #d0112b;
-  --red-soft: rgba(208, 17, 43, 0.14);
-  --gold: #e3cf93;
-  --gold-deep: #c9ad5c;
-  --ink: #0b1f45;
-  --body: #4a5468;
-  --muted: #7d8699;
-  --line: #dfe4ee;
+  --navy-950: #0c1426;
+  --navy-900: #101a31;
+  --navy-800: #14213d;   /* brand navy */
+  --navy-700: #22325a;
+  --red: #e4002b;        /* brand red: accents, on dark */
+  --red-text: #be0028;   /* brand red for small text on light */
+  --red-soft: rgba(228, 0, 43, 0.12);
+  --gublue: #b4beca;     /* brand GU Blue 30%: secondary text, tags */
+  --ink: #14213d;
+  --body: #3f4757;
+  --muted: #646b78;
+  --line: #e2dfd7;
   --paper: #ffffff;
-  --mist: #eef1f6;
-  --mist-2: #e6eaf2;
+  --cream: #f5f3ee;      /* brand cream */
+  --cream-2: #ebe8e0;
   --sidebar-w: 300px;
   --radius: 14px;
-  --display: "Bebas Neue", "Oswald", Impact, sans-serif;
-  --sans: "Figtree", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --display: "Barlow Condensed", "Arial Narrow", sans-serif;
+  --sans: "Barlow", "Segoe UI", system-ui, -apple-system, sans-serif;
 }
 
 * { box-sizing: border-box; }
@@ -37,7 +39,7 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-a { color: var(--red); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+a { color: var(--red-text); text-decoration-thickness: 1px; text-underline-offset: 3px; }
 
 /* ---------- Layout ---------- */
 
@@ -73,7 +75,7 @@ a { color: var(--red); text-decoration-thickness: 1px; text-underline-offset: 3p
 .brand-text span { display: block; font-size: 13px; color: #aab3c7; line-height: 1.3; }
 
 .nav {
-  background: rgba(19, 40, 90, 0.55);
+  background: rgba(34, 50, 90, 0.55);
   border-radius: 10px;
   padding: 10px;
 }
@@ -82,7 +84,7 @@ a { color: var(--red); text-decoration-thickness: 1px; text-underline-offset: 3p
   font-size: 10.5px;
   letter-spacing: 0.16em;
   text-transform: uppercase;
-  color: var(--gold);
+  color: var(--gublue);
   opacity: 0.8;
   padding: 12px 14px 4px;
 }
@@ -119,9 +121,7 @@ a { color: var(--red); text-decoration-thickness: 1px; text-underline-offset: 3p
 .hero {
   position: relative;
   padding: 110px 8vw 100px;
-  background:
-    radial-gradient(900px 500px at 92% 20%, rgba(208, 17, 43, 0.16), transparent 60%),
-    linear-gradient(135deg, var(--navy-900), var(--navy-800));
+  background: var(--navy-800);
   color: #fff;
   overflow: hidden;
 }
@@ -131,8 +131,8 @@ a { color: var(--red); text-decoration-thickness: 1px; text-underline-offset: 3p
   align-items: center;
   gap: 10px;
   padding: 8px 18px;
-  border: 1px solid rgba(208, 17, 43, 0.6);
-  background: rgba(208, 17, 43, 0.14);
+  border: 1px solid rgba(228, 0, 43, 0.6);
+  background: rgba(228, 0, 43, 0.14);
   border-radius: 999px;
   font-size: 12.5px;
   font-weight: 800;
@@ -152,17 +152,18 @@ a { color: var(--red); text-decoration-thickness: 1px; text-underline-offset: 3p
 
 .hero h1 {
   font-family: var(--display);
-  font-weight: 400;
-  font-size: clamp(56px, 8vw, 112px);
-  line-height: 0.92;
+  font-weight: 800;
+  text-transform: uppercase;
+  font-size: clamp(54px, 7.5vw, 104px);
+  line-height: 0.95;
   margin: 0;
-  letter-spacing: 0.01em;
+  letter-spacing: 0.005em;
 }
 
 .hero h1 .red { color: var(--red); display: block; }
 
 .hero .sub {
-  color: var(--gold);
+  color: var(--gublue);
   font-weight: 700;
   font-size: 20px;
   margin: 22px 0 0;
@@ -184,7 +185,7 @@ a { color: var(--red); text-decoration-thickness: 1px; text-underline-offset: 3p
 }
 
 .stat {
-  border-top: 2px solid rgba(227, 207, 147, 0.5);
+  border-top: 2px solid rgba(180, 190, 202, 0.45);
   padding-top: 12px;
 }
 
@@ -192,7 +193,8 @@ a { color: var(--red); text-decoration-thickness: 1px; text-underline-offset: 3p
   display: block;
   font-family: var(--display);
   font-size: 40px;
-  font-weight: 400;
+  font-weight: 800;
+  text-transform: uppercase;
   line-height: 1;
   color: #fff;
 }
@@ -206,24 +208,25 @@ a { color: var(--red); text-decoration-thickness: 1px; text-underline-offset: 3p
   padding: 88px 8vw;
 }
 
-.section.alt { background: var(--mist); }
+.section.alt { background: var(--cream); }
 
 .eyebrow {
   font-size: 13px;
   font-weight: 800;
   letter-spacing: 0.16em;
   text-transform: uppercase;
-  color: var(--red);
+  color: var(--red-text);
   margin: 0 0 8px;
 }
 
 .section h2 {
-  font-family: var(--sans);
+  font-family: var(--display);
   font-weight: 800;
+  text-transform: uppercase;
   color: var(--ink);
-  font-size: clamp(34px, 4.2vw, 52px);
-  letter-spacing: -0.02em;
-  line-height: 1.08;
+  font-size: clamp(38px, 4.6vw, 58px);
+  letter-spacing: 0.005em;
+  line-height: 1;
   margin: 0 0 18px;
 }
 
@@ -239,7 +242,7 @@ a { color: var(--red); text-decoration-thickness: 1px; text-underline-offset: 3p
   font-size: 12.5px;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: var(--red);
+  color: var(--red-text);
   margin: 0 0 10px;
 }
 
@@ -258,10 +261,10 @@ a { color: var(--red); text-decoration-thickness: 1px; text-underline-offset: 3p
   padding: 26px 28px;
 }
 
-.section.alt .card { border-color: var(--mist-2); border-left-color: var(--navy-800); }
+.section.alt .card { border-color: var(--cream-2); border-left-color: var(--navy-800); }
 
 .card.red { border-left-color: var(--red); }
-.card.gold { border-left-color: var(--gold-deep); }
+.card.accent { border-left-color: var(--gublue); }
 
 .card p:last-child, .card ul:last-child, .card ol:last-child { margin-bottom: 0; }
 .card p:first-child { margin-top: 0; }
@@ -273,10 +276,10 @@ a { color: var(--red); text-decoration-thickness: 1px; text-underline-offset: 3p
 }
 
 .card.dark h3 { color: #fff; }
-.card.dark h4 { color: var(--gold); }
+.card.dark h4 { color: var(--gublue); }
 
 .card.dashed {
-  border: 2px dashed var(--mist-2);
+  border: 2px dashed var(--cream-2);
   border-left-width: 2px;
 }
 
@@ -299,7 +302,7 @@ ul.dots li::before {
   background: var(--red);
 }
 
-.card.dark ul.dots li::before { background: var(--gold); }
+.card.dark ul.dots li::before { background: var(--gublue); }
 
 ol.steps { counter-reset: step; }
 
@@ -329,8 +332,8 @@ ol.steps > li::before {
 ol.steps > li strong { color: var(--ink); }
 
 .callout {
-  background: var(--mist);
-  border-left: 5px solid var(--gold-deep);
+  background: var(--cream);
+  border-left: 5px solid var(--gublue);
   border-radius: 0 var(--radius) var(--radius) 0;
   padding: 24px 28px;
 }
@@ -351,7 +354,7 @@ ol.steps > li strong { color: var(--ink); }
   padding: 3px 9px;
   border-radius: 999px;
   background: var(--red-soft);
-  color: var(--red);
+  color: var(--red-text);
   vertical-align: middle;
   margin-left: 6px;
 }
@@ -377,9 +380,9 @@ td { padding: 14px 18px; border-top: 1px solid var(--line); vertical-align: top;
 
 td:first-child { color: var(--ink); font-weight: 700; }
 
-tr.highlight td { background: rgba(208, 17, 43, 0.05); }
+tr.highlight td { background: rgba(228, 0, 43, 0.05); }
 
-.weight { font-family: var(--display); font-size: 30px; color: var(--red); line-height: 1; font-weight: 400; }
+.weight { font-family: var(--display); font-size: 32px; color: var(--red-text); line-height: 1; font-weight: 800; }
 
 /* ---------- Timeline ---------- */
 
@@ -392,7 +395,7 @@ tr.highlight td { background: rgba(208, 17, 43, 0.05); }
   top: 6px;
   bottom: 6px;
   width: 2px;
-  background: var(--mist-2);
+  background: var(--cream-2);
 }
 
 .timeline li {
@@ -423,7 +426,7 @@ tr.highlight td { background: rgba(208, 17, 43, 0.05); }
   font-weight: 800;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: var(--red);
+  color: var(--red-text);
   padding-top: 2px;
 }
 
@@ -447,13 +450,13 @@ tr.highlight td { background: rgba(208, 17, 43, 0.05); }
   letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--navy-700);
-  background: var(--mist-2);
+  background: var(--cream-2);
   border-radius: 4px;
   padding: 2px 7px;
   margin-top: 6px;
 }
 
-.owner.you { background: var(--navy-800); color: var(--gold); }
+.owner.you { background: var(--navy-800); color: var(--gublue); }
 
 /* ---------- Run of show ---------- */
 
@@ -471,7 +474,7 @@ tr.highlight td { background: rgba(208, 17, 43, 0.05); }
 }
 
 .ros-what { padding: 16px 22px; }
-.ros-time small { display: block; font-weight: 600; font-size: 13px; color: var(--gold); margin-top: 2px; }
+.ros-time small { display: block; font-weight: 600; font-size: 13px; color: var(--gublue); margin-top: 2px; }
 
 .slot-wrap { margin-top: 24px; background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px 26px; }
 .slot-bar { display: grid; grid-template-columns: 2fr 1fr; border-radius: 8px; overflow: hidden; }
@@ -479,8 +482,8 @@ tr.highlight td { background: rgba(208, 17, 43, 0.05); }
 .slot-bar .seg b { font-weight: 800; }
 .slot-bar .seg span { font-size: 14px; font-weight: 700; }
 .slot-bar .present { background: var(--navy-800); color: #fff; }
-.slot-bar .present span { color: var(--gold); }
-.slot-bar .fb { background: var(--gold); color: var(--ink); }
+.slot-bar .present span { color: var(--gublue); }
+.slot-bar .fb { background: var(--gublue); color: var(--ink); }
 .slot-ticks { position: relative; height: 26px; font-size: 13px; font-weight: 700; color: var(--muted); }
 .slot-ticks span { position: absolute; top: 6px; }
 .slot-ticks .t0 { left: 0; }
@@ -513,6 +516,7 @@ details.template summary {
 }
 
 details.template summary::-webkit-details-marker { display: none; }
+em { font-style: normal; font-weight: 600; }
 
 details.template summary .meta {
   font-size: 12px;
@@ -526,7 +530,7 @@ details.template summary .meta {
 details.template summary::after {
   content: "+";
   font-size: 24px;
-  color: var(--red);
+  color: var(--red-text);
   font-weight: 400;
   width: 20px;
   text-align: center;
@@ -541,7 +545,7 @@ details.template[open] summary::after { content: "–"; }
 
 .email {
   position: relative;
-  background: var(--mist);
+  background: var(--cream);
   border-radius: 10px;
   padding: 22px 24px;
   font-size: 15.5px;
@@ -570,7 +574,7 @@ details.template[open] summary::after { content: "–"; }
 .copy-btn:hover { border-color: var(--navy-800); }
 .copy-btn.done { background: var(--navy-800); color: #fff; }
 
-.fill { background: rgba(227, 207, 147, 0.45); border-radius: 3px; padding: 0 3px; }
+.fill { background: rgba(180, 190, 202, 0.5); border-radius: 3px; padding: 0 3px; }
 
 .note { font-size: 14.5px; color: var(--muted); }
 
